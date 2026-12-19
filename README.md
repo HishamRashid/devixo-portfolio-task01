@@ -110,7 +110,7 @@ The full internship PDF report is in [`documentation/`](documentation/).
 
 1. Download or clone the repository:
    ```bash
-   git clone https://github.com/aliabc/devixo-portfolio-task01.git
+   git clone https://github.com/HishamRashid/devixo-portfolio-task01.git
    ```
 2. Open the project folder.
 3. Open `index.html` in any modern browser (Chrome, Edge, Firefox or Safari). In Visual Studio Code you can also use the **Live Server** extension.
