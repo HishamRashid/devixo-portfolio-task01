@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Devixo Solutions Task 01 Report</title>
+<style>
+@page { size: A4; margin: 18mm 16mm; }
+@page :first { margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; color: #17202a; font-size: 11pt; line-height: 1.55; margin: 0; }
+h1 { font-size: 20pt; color: #0b3b57; border-bottom: 3px solid #38d6d0; padding-bottom: 6px; margin: 0 0 14px; }
+h2 { font-size: 13pt; color: #0b3b57; margin: 18px 0 6px; }
+p, li { margin: 0 0 7px; } ul { padding-left: 20px; margin: 4px 0 10px; }
+section { page-break-before: always; }
+.title-page { page-break-before: avoid; min-height: 255mm; display: flex; flex-direction: column; justify-content: center; text-align: center; background: #07111f; color: #edf5fb; margin: 0; padding: 18mm 16mm; height: 296mm; min-height: 0; }
+.title-page .org { letter-spacing: 6px; color: #38d6d0; font-size: 12pt; font-weight: 700; }
+.title-page .prog { letter-spacing: 3px; font-size: 10.5pt; color: #9aafc2; margin-top: 6px; }
+.title-page h1 { font-size: 30pt; color: #fff; border: 0; margin: 60px 0 10px; line-height: 1.2; }
+.title-page .sub { font-size: 13pt; color: #9aafc2; margin-bottom: 70px; }
+.meta { width: 100%; max-width: 135mm; margin: 0 auto; border-collapse: collapse; text-align: left; }
+.meta td { padding: 11px 14px; border-bottom: 1px solid rgba(164,194,218,.25); font-size: 12pt; }
+.meta td:first-child { color: #38d6d0; font-weight: 700; letter-spacing: 1px; font-size: 9.5pt; width: 45%; }
+table.data { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 10pt; }
+table.data th, table.data td { border: 1px solid #cdd8e0; padding: 6px 9px; text-align: left; vertical-align: top; }
+table.data th { background: #e8f3f6; color: #0b3b57; }
+pre.tree { background: #0f1b29; color: #dbe8f2; padding: 12px 16px; border-radius: 6px; font-size: 9.5pt; line-height: 1.45; }
+figure { margin: 0 0 12px; page-break-inside: avoid; text-align: center; }
+figcaption { font-size: 9pt; color: #51606e; margin-top: 4px; }
+figure img { border: 1px solid #cdd8e0; max-width: 100%; }
+.wide img { width: 155mm; }
+.grid { display: flex; flex-wrap: wrap; gap: 10px 8px; justify-content: flex-start; }
+.grid figure.tall { width: 31mm; } .grid figure.tall img { width: 31mm; }
+.grid figure.tall figcaption { font-size: 7.5pt; }
+.link { font-size: 13pt; font-weight: 700; color: #0b5c8a; word-break: break-all; }
+img[src*="code-project-structure"] { width: 80mm !important; } img[src*="code-index"], img[src*="code-style"], img[src*="media-queries"] { width: 122mm !important; }
+.note { font-size: 9.5pt; color: #51606e; }
+</style></head><body>
+
+<div class="title-page">
+  <div class="org">DEVIXO SOLUTIONS</div>
+  <div class="prog">WEB DEVELOPMENT INTERNSHIP PROGRAM</div>
+  <h1>Task 01 — Professional Personal Portfolio Website</h1>
+  <div class="sub">Internship Project Report</div>
+  <table class="meta">
+    <tr><td>STUDENT NAME</td><td>Ali</td></tr>
+    <tr><td>INTERNSHIP DOMAIN</td><td>Web Development</td></tr>
+    <tr><td>TASK NUMBER</td><td>Task 01</td></tr>
+    <tr><td>TECHNOLOGIES</td><td>HTML5, CSS3</td></tr>
+  </table>
+</div>
+
+<section>
+<h1>1. Objective</h1>
+<p>The objective of this task is to design and develop a modern, professional and fully responsive personal portfolio website using only HTML5 and CSS3. The website presents my personal profile, technical skills, professional experience, education, projects and contact information through a clean and attractive interface.</p>
+<p>The task rules were followed throughout: no Bootstrap, Tailwind CSS, other UI framework or downloaded template was used, and all HTML and CSS was written by hand. The website uses semantic HTML, meaningful class and ID names, and was tested on desktop, laptop, tablet and mobile screen sizes.</p>
+
+<h1 style="margin-top:26px">2. Technologies Used</h1>
+<table class="data"><tr><th>Technology</th><th>Purpose in the project</th></tr>
+<tr><td>HTML5</td><td>Semantic page structure: header, nav, main, section, article, footer, form and labelled inputs.</td></tr>
+<tr><td>CSS3</td><td>All styling: custom properties, CSS Grid, Flexbox, gradients, transitions, hover effects and media queries.</td></tr>
+<tr><td>JavaScript (minimal)</td><td>Only a few lines, to open and close the mobile menu and to show a notice on the demonstration contact form.</td></tr>
+<tr><td>Google Fonts</td><td>DM Sans and Space Grotesk, with Arial as a fallback.</td></tr>
+<tr><td>Visual Studio Code, Git and GitHub</td><td>Editing, version control and hosting the source code repository.</td></tr></table>
+</section>
+
+<section>
+<h1>3. Website Structure</h1>
+<p>The portfolio is a single-page website. A fixed navigation bar links to each section, and the page scrolls smoothly between them.</p>
+<table class="data"><tr><th>#</th><th>Section</th><th>Content</th></tr>
+<tr><td>1</td><td>Home</td><td>Name, tagline, short introduction, call-to-action buttons and experience highlights</td></tr>
+<tr><td>2</td><td>About</td><td>Personal introduction, academic background and career interests</td></tr>
+<tr><td>3</td><td>Skills</td><td>Six skill cards: web development, cybersecurity, programming and data, networking, infrastructure security, tools</td></tr>
+<tr><td>4</td><td>Experience</td><td>Timeline of three professional roles</td></tr>
+<tr><td>5</td><td>Projects</td><td>Four project cards with image, description, technologies and link</td></tr>
+<tr><td>6</td><td>Education</td><td>Degree, institute, study period and academic details</td></tr>
+<tr><td>7</td><td>Community</td><td>Volunteering with the Pakistan Information Security Association</td></tr>
+<tr><td>8</td><td>Contact</td><td>Email, phone, location, social links and contact form</td></tr>
+<tr><td>9</td><td>Footer</td><td>Copyright, name, quick links and social links</td></tr></table>
+<h2>Folder structure</h2>
+<pre class="tree">portfolio/
+├── index.html
+├── style.css
+├── README.md
+├── images/
+│   ├── quranic-bloom-homepage.png
+│   ├── ingram-advisory-homepage.png
+│   ├── security-auditing-framework.png
+│   └── database-web-security-audit.png
+├── screenshots/   (desktop, mobile, code)
+└── documentation/ (this report)</pre>
+</section>
+
+<section>
+<h1>4. Design Approach</h1>
+<ul>
+<li><b>Professional dark theme.</b> A deep navy background with cyan and blue accents gives a modern, technical look that suits a cybersecurity and development profile.</li>
+<li><b>Good contrast and readable typography.</b> Light text on a dark background, with two Google fonts: Space Grotesk for headings and DM Sans for body text. Body line height is 1.65 for easy reading.</li>
+<li><b>Consistent spacing and hierarchy.</b> Every section follows the same pattern: a small numbered label, a large heading with a gradient highlight, then the content. All colours and fonts are defined once as CSS custom properties.</li>
+<li><b>Mobile-friendly layout.</b> The layout uses CSS Grid and Flexbox. Media queries at 980 px, 760 px and 420 px reshape the page: columns stack, the navigation becomes a hamburger menu, and the skill cards move to a single column. Testing at widths from 320 px to 1440 px showed no horizontal scrolling.</li>
+<li><b>Subtle motion.</b> Smooth scrolling and short hover animations make the page feel polished without being distracting. A reduced-motion rule turns animation off for users who prefer it.</li>
+<li><b>Honest content.</b> Only skills I actually know are listed. Illustrative project graphics are labelled as illustrations, and the contact form is clearly marked as a front-end demonstration.</li>
+</ul>
+</section>
+
+<section>
+<h1>5. Website Features</h1>
+<ul>
+<li>Fixed navigation bar with working links to every section, and a hamburger menu on mobile</li>
+<li>Hero section with name, professional tagline, short introduction, call-to-action buttons and experience highlights (2+ years in web development, 3+ years in cybersecurity)</li>
+<li>Skill cards grouped by area, each with skill tags</li>
+<li>Experience timeline and education list</li>
+<li>Four project cards with image or thumbnail, description, technologies used and a link where available</li>
+<li>Contact section with email, phone, location and GitHub, LinkedIn and Facebook links</li>
+<li>Contact form UI with name, email, subject, message and submit button (no backend required)</li>
+<li>Footer with copyright, name, quick navigation links and social links</li>
+<li>Smooth scrolling between sections</li>
+<li>Hover animations on buttons, navigation links, skill cards, project cards and social links</li>
+<li>Responsive layout for desktop, laptop, tablet and mobile with no horizontal scrolling</li>
+<li>Semantic HTML, clean code, and meaningful class and ID names</li>
+</ul>
+<h2>Responsive testing</h2>
+<table class="data"><tr><th>Device type</th><th>Width tested</th><th>Result</th></tr>
+<tr><td>Desktop</td><td>1440 px</td><td>Two-column layout, full navigation bar. No horizontal scroll.</td></tr>
+<tr><td>Laptop</td><td>1024–1280 px</td><td>Same layout, adjusted spacing. No horizontal scroll.</td></tr>
+<tr><td>Tablet</td><td>768 px</td><td>Single-column sections, mobile menu. No horizontal scroll.</td></tr>
+<tr><td>Mobile</td><td>320–390 px</td><td>Stacked cards, mobile menu, readable text. No horizontal scroll.</td></tr></table>
+</section>
+
+<section>
+<h1>6. Code Screenshots</h1>
+<p class="note">The project folder structure, the HTML source, the CSS source and the responsive media queries.</p>
+<figure class="wide"><img src="../screenshots/code/01-code-project-structure.png" alt="Project folder structure"><figcaption>Project folder structure</figcaption></figure>
+<figure class="wide"><img src="../screenshots/code/02-code-index-html.png" alt="index.html: head, navigation and hero section"><figcaption>index.html: head, navigation and hero section</figcaption></figure>
+<figure class="wide"><img src="../screenshots/code/03-code-style-css.png" alt="style.css: design variables and base styles"><figcaption>style.css: design variables and base styles</figcaption></figure>
+<figure class="wide"><img src="../screenshots/code/04-code-responsive-media-queries.png" alt="style.css: responsive media queries"><figcaption>style.css: responsive media queries</figcaption></figure>
+
+</section>
+
+<section>
+<h1>7. Desktop Screenshots</h1>
+<p class="note">Screenshots of the final website on a desktop screen, covering every section and the footer.</p>
+<figure class="wide"><img src="../screenshots/desktop/01-desktop-home.png" alt="Figure: Home / hero section (desktop)"><figcaption>Figure: Home / hero section (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/02-desktop-about.png" alt="About section (desktop)"><figcaption>About section (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/03-desktop-skills.png" alt="Skills section (desktop)"><figcaption>Skills section (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/04-desktop-experience.png" alt="Experience section (desktop)"><figcaption>Experience section (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/05-desktop-projects-websites.png" alt="Projects section: website projects (desktop)"><figcaption>Projects section: website projects (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/06-desktop-projects-security.png" alt="Projects section: security projects (desktop)"><figcaption>Projects section: security projects (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/07-desktop-education.png" alt="Education section (desktop)"><figcaption>Education section (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/08-desktop-community.png" alt="Community and volunteering section (desktop)"><figcaption>Community and volunteering section (desktop)</figcaption></figure>
+<figure class="wide"><img src="../screenshots/desktop/09-desktop-contact-footer.png" alt="Contact section and footer (desktop)"><figcaption>Contact section and footer (desktop)</figcaption></figure>
+
+</section>
+
+<section>
+<h1>8. Mobile Screenshots</h1>
+<p class="note">Screenshots of the final website on a mobile phone, covering every section and the footer.</p>
+<div class="grid">
+<figure class="tall"><img src="../screenshots/mobile/01-mobile-home.png" alt="Home / hero"><figcaption>Home / hero</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/02-mobile-menu.png" alt="Mobile menu"><figcaption>Mobile menu</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/03-mobile-about.png" alt="About"><figcaption>About</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/04-mobile-skills.png" alt="Skills"><figcaption>Skills</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/05-mobile-experience.png" alt="Experience"><figcaption>Experience</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/06-mobile-projects-websites.png" alt="Projects (websites)"><figcaption>Projects (websites)</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/07-mobile-projects-security.png" alt="Projects (security)"><figcaption>Projects (security)</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/08-mobile-education.png" alt="Education"><figcaption>Education</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/09-mobile-community.png" alt="Community"><figcaption>Community</figcaption></figure>
+<figure class="tall"><img src="../screenshots/mobile/10-mobile-contact-footer.png" alt="Contact form and footer"><figcaption>Contact form and footer</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h1>9. Project Screenshots</h1>
+<p>The portfolio presents four projects. The first two use screenshots of the live websites. The last two use illustrative graphics that are labelled as such.</p>
+<div class="grid" style="gap:12px">
+<figure class="wide" style="width:76mm"><img style="width:76mm" src="../images/quranic-bloom-homepage.png" alt="Quranic Bloom"><figcaption><b>Quranic Bloom</b> (live website). Designed, developed and maintained the complete website.</figcaption></figure>
+<figure class="wide" style="width:76mm"><img style="width:76mm" src="../images/ingram-advisory-homepage.png" alt="Ingram Advisory Group"><figcaption><b>Ingram Advisory Group</b> (live website). Custom-coded static website with HTML5, CSS3, JavaScript and Python.</figcaption></figure>
+<figure class="wide" style="width:76mm"><img style="width:76mm" src="../images/security-auditing-framework.png" alt="Security Auditing Framework"><figcaption><b>Security Auditing Framework</b> (illustrative graphic). A website security assessment framework in development.</figcaption></figure>
+<figure class="wide" style="width:76mm"><img style="width:76mm" src="../images/database-web-security-audit.png" alt="Database and Web Security Audit"><figcaption><b>Database &amp; Web Security Audit</b> (illustrative graphic). Audit and hardening of a WordPress news website.</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h1>10. Conclusion</h1>
+<p>This task produced a complete, professional personal portfolio website built from scratch with HTML5 and CSS3. It meets every requirement: all required sections, skill cards, project cards, a contact form UI, a footer, a navigation bar, smooth scrolling, hover animations, a consistent colour theme and a responsive layout that works from small phones to large desktop screens.</p>
+<p>Through this task I practised the fundamentals of professional web design: semantic HTML structure, CSS layouts with Grid and Flexbox, responsive design with media queries, navigation, animations, user interface design, and publishing a project on GitHub. The result is a portfolio that presents my web development and cybersecurity skills clearly, and one I can keep improving as I take on new projects.</p>
+
+<h1 style="margin-top:30px">11. GitHub Repository Link</h1>
+<p>The complete source code (HTML, CSS, images, screenshots, this report and README.md) is available at:</p>
+<p class="link">https://github.com/aliabc/devixo-portfolio-task01</p>
+</section>
+</body></html>
