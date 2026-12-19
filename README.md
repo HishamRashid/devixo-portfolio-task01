@@ -2,7 +2,7 @@
 
 **Devixo Solutions — Web Development Internship Program · Task 01**
 
-A modern, fully responsive personal portfolio website built from scratch with HTML5 and CSS3. It presents my profile, technical skills, professional experience, projects, education and contact details in a clean, dark, professional interface.
+A modern, fully responsive personal portfolio website built from scratch with HTML5 and CSS3. It presents my profile, technical skills, professional experience, projects, education, and contact details in a clean, dark, professional interface.
 
 **GitHub repository:** https://github.com/HishamRashid/devixo-portfolio-task01.git
 
@@ -129,7 +129,7 @@ The full internship PDF report is in [`documentation/`](documentation/).
 ## Author
 
 **Hisham Rashid** — Islamabad, Pakistan
-[GitHub](https://github.com/aliabc) · [LinkedIn](https://linkedin.com/aliabc) · [Facebook](https://facebook.com/aliabc)
+[GitHub](https://github.com/HishamRashid/devixo-portfolio-task01) · [LinkedIn](https://linkedin.com/in/hishamrashid) · [Facebook](https://facebook.com/)
 
 ---
 *Devixo Solutions Web Development Internship — Task 01*
