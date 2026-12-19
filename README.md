@@ -4,7 +4,7 @@
 
 A modern, fully responsive personal portfolio website built from scratch with HTML5 and CSS3. It presents my profile, technical skills, professional experience, projects, education and contact details in a clean, dark, professional interface.
 
-**GitHub repository:** https://github.com/aliabc/devixo-portfolio-task01
+**GitHub repository:** https://github.com/HishamRashid/devixo-portfolio-task01.git
 
 ## Project description
 
